@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>სასტუმროს ოთახის დაჯავშნა</title>
+</head>
+<body>
+    <h1>სასტუმროს ოთახის დაჯავშნა</h1>
+    <form>
+        <p>
+            <label for="fullname">სახელი და გვარი</label>
+            <input type="text" id="fullname" name="fullname" required>
+        </p>
+        <p>
+            <label for="phone">ტელეფონი</label>
+            <input type="tel" id="phone" name="phone" required>
+        </p>
+        <p>
+            <label for="checkin">ჩამოსვლის თარიღი</label>
+            <input type="date" id="checkin" name="checkin" required>
+        </p>
+        <p>
+            <label for="checkout">გამგზავრების თარიღი</label>
+            <input type="date" id="checkout" name="checkout" required>
+        </p>
+        <p>
+            <label for="guests">სტუმრების რაოდენობა</label>
+            <input type="number" id="guests" name="guests" min="1" required>
+        </p>
+        <p>
+            <label for="city">ქალაქი</label>
+            <select name="city" id="city">
+                <option>თბილისი</option>
+                <option>ბათუმი</option>
+                <option>ყაზბეგი</option>
+            </select>
+        </p>
+        <p>ოთახის ტიპი:
+            <input type="radio" id="single" name="room" value="single">
+            <label for="single">ერთადგილიანი</label>
+            <input type="radio" id="double" name="room" value="double">
+            <label for="double">ორადგილიანი</label>
+            <input type="radio" id="family" name="room" value="family">
+            <label for="family">ოჯახური</label>
+        </p>
+        <p>დამატებითი სერვისები:
+            <input type="checkbox" id="breackfast" name="breackfast" value="yes">
+            <label for="breackfast">საუზმე</label>
+            <input type="checkbox" id="transfer" name="transfer" value="yes">
+            <label for="transfer">ტრანსფერი</label>
+            <input type="checkbox" id="parking" name="parking" value="yes">
+            <label for="parking">პარკინგი</label>
+        </p>
+        <p>
+            <label for="comment">კომენტარი</label>
+            <textarea name="comment" id="comment"></textarea>
+        </p>
+        <button>დაჯავშნა</button>
+    </form>
+</body>
+</html>
